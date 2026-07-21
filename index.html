@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FocusFlow Dashboard</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+rel="stylesheet"
+/>
+
+<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<!-- Background Effects -->
+<div class="blur blur1"></div>
+<div class="blur blur2"></div>
+
+<!-- ======================
+     SIDEBAR
+====================== -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <i class="ri-rocket-2-fill"></i>
+
+        <h2>FocusFlow</h2>
+
+        <button id="toggle-sidebar">
+            <i class="ri-menu-line"></i>
+        </button>
+
+    </div>
+
+    <nav>
+
+        <a href="#dashboard" class="nav-link active">
+            <i class="ri-dashboard-fill"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="#todo-section" class="nav-link">
+            <i class="ri-checkbox-circle-fill"></i>
+            <span>Todo</span>
+        </a>
+
+        <a href="#planner-section" class="nav-link">
+            <i class="ri-calendar-schedule-fill"></i>
+            <span>Planner</span>
+        </a>
+
+        <a href="#pomodoro-section" class="nav-link">
+            <i class="ri-timer-fill"></i>
+            <span>Pomodoro</span>
+        </a>
+
+        <a href="#weather-section" class="nav-link">
+            <i class="ri-cloud-fill"></i>
+            <span>Weather</span>
+        </a>
+
+        <a href="#quote-section" class="nav-link">
+            <i class="ri-lightbulb-flash-fill"></i>
+            <span>Quotes</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+<!-- ======================
+     MAIN CONTENT
+====================== -->
+
+<main class="main">
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+        <div>
+
+            <h1 id="greeting">
+                Welcome Back 👋
+            </h1>
+
+            <p>
+                Stay focused and productive today.
+            </p>
+
+        </div>
+
+        <div class="top-actions">
+
+            <div id="datetime"></div>
+
+            <button id="theme-btn">
+                <i class="ri-moon-fill"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- DASHBOARD -->
+
+    <section class="dashboard">
+
+        <!-- WEATHER -->
+
+        <div
+        class="card weather-card"
+        id="weather-section">
+
+            <div class="card-header">
+
+                <h3>Weather</h3>
+
+                <i class="ri-cloud-fill"></i>
+
+            </div>
+
+            <div class="weather-search">
+
+                <input
+                type="text"
+                id="city"
+                placeholder="Enter city">
+
+                <button
+                id="search-weather">
+                    Search
+                </button>
+
+            </div>
+
+            <div id="weather-result"></div>
+
+        </div>
+
+        <!-- POMODORO -->
+
+        <div
+        class="card pomodoro-card"
+        id="pomodoro-section">
+
+            <div class="card-header">
+
+                <h3>Pomodoro</h3>
+
+                <i class="ri-timer-fill"></i>
+
+            </div>
+
+            <h1 id="timer">
+                25:00
+            </h1>
+
+            <div class="timer-buttons">
+
+                <button id="start">
+                    Start
+                </button>
+
+                <button id="pause">
+                    Pause
+                </button>
+
+                <button id="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- GOALS -->
+
+        <div
+        class="card goals-card"
+        id="dashboard">
+
+            <div class="card-header">
+
+                <h3>Daily Goals</h3>
+
+                <i class="ri-flag-fill"></i>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                type="text"
+                id="goal-input"
+                placeholder="Add goal">
+
+                <button
+                id="add-goal">
+                    Add
+                </button>
+
+            </div>
+
+            <ul id="goal-list"></ul>
+
+        </div>
+
+        <!-- TODO -->
+
+        <div
+        class="card todo-card"
+        id="todo-section">
+
+            <div class="card-header">
+
+                <h3>Todo List</h3>
+
+                <i class="ri-checkbox-circle-fill"></i>
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                type="text"
+                id="todo-input"
+                placeholder="Add task">
+
+                <button
+                id="add-todo">
+                    Add
+                </button>
+
+            </div>
+
+            <ul id="todo-list"></ul>
+
+        </div>
+
+        <!-- PLANNER -->
+
+        <div
+        class="card planner-card"
+        id="planner-section">
+
+            <div class="card-header">
+
+                <h3>Daily Planner</h3>
+
+                <i class="ri-calendar-schedule-fill"></i>
+
+            </div>
+
+            <textarea
+            id="planner"
+            placeholder="Plan your day...">
+            </textarea>
+
+            <button id="save-plan">
+                Save Planner
+            </button>
+
+        </div>
+
+        <!-- QUOTES -->
+
+        <div
+        class="card quote-card"
+        id="quote-section">
+
+            <div class="card-header">
+
+                <h3>Motivation</h3>
+
+                <i class="ri-lightbulb-flash-fill"></i>
+
+            </div>
+
+            <p id="quote">
+                Success starts with consistency.
+            </p>
+
+            <button id="new-quote">
+                New Quote
+            </button>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="card stats-card">
+
+            <div class="card-header">
+
+                <h3>Statistics</h3>
+
+                <i class="ri-bar-chart-box-fill"></i>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-box">
+
+                    <h2 id="task-count">
+                        0
+                    </h2>
+
+                    <p>Tasks</p>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <h2 id="goal-count">
+                        0
+                    </h2>
+
+                    <p>Goals</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ======================
+     JAVASCRIPT FILES
+====================== -->
+
+<script src="./js/app.js"></script>
+<script src="./js/todo.js"></script>
+<script src="./js/goals.js"></script>
+<script src="./js/planner.js"></script>
+<script src="./js/pomodoro.js"></script>
+<script src="./js/weather.js"></script>
+<script src="./js/quotes.js"></script>
+<script src="./js/theme.js"></script>
+<script src="./js/sidebar.js"></script>
+
+</body>
+</html>

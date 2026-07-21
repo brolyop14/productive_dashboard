@@ -1,0 +1,1233 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: #070b16;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #6366f1, #8b5cf6);
+  border-radius: 50px;
+}
+
+/* =========================
+   BACKGROUND BLURS
+========================= */
+
+.blur {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+.blur1 {
+  width: 350px;
+  height: 350px;
+  background: #8b5cf6;
+  top: -100px;
+  left: -100px;
+  opacity: 0.35;
+}
+
+.blur2 {
+  width: 350px;
+  height: 350px;
+  background: #06b6d4;
+  right: -100px;
+  bottom: -100px;
+  opacity: 0.3;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 270px;
+  height: 100vh;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(20px);
+
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 50px;
+}
+
+.logo i {
+  font-size: 2rem;
+  color: #8b5cf6;
+}
+
+.logo h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+
+  color: #cbd5e1;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 18px;
+
+  border-radius: 14px;
+
+  transition: 0.35s;
+}
+
+.sidebar nav a i {
+  font-size: 1.2rem;
+}
+
+.sidebar nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #fff;
+
+  transform: translateX(8px);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.main {
+  margin-left: 270px;
+  padding: 30px;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.topbar p {
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#datetime {
+  padding: 12px 18px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 14px;
+
+  color: #e2e8f0;
+}
+
+#theme-btn {
+  width: 52px;
+  height: 52px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 1.2rem;
+
+  transition: 0.35s;
+}
+
+#theme-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.45);
+}
+
+/* =========================
+   DASHBOARD GRID
+========================= */
+
+.dashboard {
+  display: grid;
+
+  grid-template-columns: repeat(12, 1fr);
+
+  gap: 24px;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.card {
+  position: relative;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  overflow: hidden;
+
+  transition: 0.4s;
+}
+
+/* Shine Effect */
+
+.card::before {
+  content: "";
+
+  position: absolute;
+
+  top: -150%;
+  left: -50%;
+
+  width: 120px;
+  height: 350%;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  transform: rotate(25deg);
+
+  transition: 0.8s;
+}
+
+.card:hover::before {
+  left: 140%;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(139, 92, 246, 0.35);
+
+  box-shadow: 0 15px 40px rgba(139, 92, 246, 0.18);
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-header i {
+  font-size: 1.4rem;
+  color: #8b5cf6;
+}
+
+/* =========================
+   BENTO GRID AREAS
+========================= */
+
+.weather-card {
+  grid-column: span 4;
+}
+
+.pomodoro-card {
+  grid-column: span 4;
+}
+
+.goals-card {
+  grid-column: span 4;
+}
+
+.todo-card {
+  grid-column: span 6;
+}
+
+.planner-card {
+  grid-column: span 6;
+}
+
+.quote-card {
+  grid-column: span 8;
+}
+
+.stats-card {
+  grid-column: span 4;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-group,
+.weather-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.weather-search input {
+  flex: 1;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 14px;
+
+  padding: 14px 16px;
+
+  color: white;
+
+  outline: none;
+}
+
+.input-group input::placeholder,
+.weather-search input::placeholder {
+  color: #94a3b8;
+}
+
+.input-group button,
+.weather-search button {
+  border: none;
+
+  padding: 14px 20px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.input-group button:hover,
+.weather-search button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+}
+
+/* =========================
+   TODO LIST
+========================= */
+
+#todo-list {
+  list-style: none;
+}
+
+#todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 12px;
+
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  transition: 0.35s;
+}
+
+#todo-list li:hover {
+  transform: translateX(6px);
+
+  background: rgba(255, 255, 255, 0.07);
+}
+
+#todo-list button {
+  border: none;
+
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+
+  background: #ef4444;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+/* =========================
+   GOALS LIST
+========================= */
+
+#goal-list {
+  list-style: none;
+}
+
+#goal-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 12px;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#goal-list button {
+  border: none;
+
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+
+  background: #10b981;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+.goal-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.goal-complete {
+  background: #10b981 !important;
+}
+
+.goal-delete {
+  background: #ef4444 !important;
+}
+
+.goal-complete,
+.goal-delete {
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* =========================
+   WEATHER CARD
+========================= */
+
+#weather-result {
+  margin-top: 20px;
+}
+
+#weather-result h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+#weather-result p {
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+/* =========================
+   WEATHER CARD
+========================= */
+
+.weather-box{
+    text-align:center;
+    padding:20px 10px;
+}
+
+.weather-temp{
+    font-size:3rem;
+    font-weight:700;
+
+    background:linear-gradient(
+        135deg,
+        #06b6d4,
+        #8b5cf6
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    margin-bottom:10px;
+}
+
+.condition{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.weather-info{
+    margin-top:20px;
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.weather-item{
+    padding:12px 18px;
+
+    border-radius:14px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:1px solid
+    rgba(255,255,255,.08);
+}
+
+.weather-loading{
+    text-align:center;
+    padding:20px;
+
+    color:#06b6d4;
+
+    animation:
+    pulseWeather 1.5s infinite;
+}
+
+.weather-error{
+    color:#ef4444;
+    text-align:center;
+    margin-top:15px;
+}
+
+@keyframes pulseWeather{
+
+    0%{
+        opacity:.4;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.4;
+    }
+}
+
+/* =========================
+   POMODORO CARD
+========================= */
+
+.pomodoro-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#timer {
+  font-size: 4rem;
+  font-weight: 700;
+
+  margin: 20px 0;
+
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.timer-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.timer-buttons button {
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  transition: 0.35s;
+}
+
+.timer-buttons button:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 12px 25px rgba(139, 92, 246, 0.35);
+}
+
+/* =========================
+   POMODORO SESSION BOX
+========================= */
+
+#session-box {
+  margin-top: 20px;
+
+  text-align: center;
+
+  width: 100%;
+
+  padding: 16px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#session-box h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+#session-count {
+  font-size: 2rem;
+  font-weight: 700;
+
+  color: #8b5cf6;
+}
+
+/* =========================
+   POMODORO TOAST
+========================= */
+
+.pomodoro-toast {
+  position: fixed;
+
+  top: 30px;
+  left: 50%;
+
+  transform: translateX(-50%) translateY(-30px);
+
+  padding: 16px 24px;
+
+  border-radius: 16px;
+
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+
+  color: white;
+
+  font-weight: 600;
+
+  opacity: 0;
+
+  z-index: 9999;
+
+  transition: 0.3s;
+}
+
+.pomodoro-toast.show {
+  opacity: 1;
+
+  transform: translateX(-50%) translateY(0);
+}
+
+/* =========================
+   TIMER GLOW
+========================= */
+
+#timer {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+  }
+
+  50% {
+    text-shadow: 0 0 30px rgba(139, 92, 246, 0.9);
+  }
+
+  100% {
+    text-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+  }
+}
+
+/* =========================
+   PLANNER
+========================= */
+
+#planner {
+  width: 100%;
+  height: 250px;
+
+  resize: none;
+
+  margin-bottom: 20px;
+
+  padding: 18px;
+
+  border: none;
+
+  outline: none;
+
+  color: white;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#planner::placeholder {
+  color: #94a3b8;
+}
+
+#save-plan {
+  border: none;
+
+  padding: 14px 22px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #06b6d4, #6366f1);
+
+  transition: 0.35s;
+}
+
+#save-plan:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 15px 35px rgba(6, 182, 212, 0.3);
+}
+
+/* =========================
+   PLANNER TOAST
+========================= */
+
+.planner-toast {
+  position: fixed;
+
+  top: 30px;
+  right: 30px;
+
+  padding: 14px 20px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+
+  color: white;
+
+  font-weight: 600;
+
+  z-index: 9999;
+
+  opacity: 0;
+
+  transform: translateY(-20px);
+
+  transition: 0.3s;
+}
+
+.planner-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#char-count,
+#last-saved {
+  font-size: 0.9rem;
+}
+
+/* =========================
+   QUOTE CARD
+========================= */
+
+.quote-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#quote {
+  font-size: 1.2rem;
+
+  line-height: 1.8;
+
+  color: #e2e8f0;
+
+  margin: 20px 0;
+
+  font-style: italic;
+}
+
+#new-quote {
+  align-self: flex-start;
+
+  border: none;
+
+  padding: 14px 22px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+
+  transition: 0.35s;
+}
+
+#new-quote:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 15px 35px rgba(236, 72, 153, 0.35);
+}
+
+/* =========================
+   QUOTE STYLING
+========================= */
+
+#quote{
+    font-size:1.15rem;
+    line-height:1.8;
+    color:#e2e8f0;
+    min-height:120px;
+}
+
+#quote-author{
+    margin-top:15px;
+
+    color:#8b5cf6;
+
+    font-weight:600;
+
+    font-size:.95rem;
+}
+
+/* =========================
+   QUOTE ANIMATION
+========================= */
+
+.quote-fade{
+    opacity:0;
+    transform:translateY(10px);
+    transition:.3s;
+}
+
+#quote{
+    transition:.3s;
+}
+
+/* =========================
+   STATS CARD
+========================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.stat-box {
+  text-align: center;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  transition: 0.35s;
+}
+
+.stat-box:hover {
+  transform: translateY(-6px);
+}
+
+.stat-box h2 {
+  font-size: 2rem;
+
+  margin-bottom: 10px;
+
+  color: #8b5cf6;
+}
+
+.stat-box p {
+  color: #94a3b8;
+}
+
+/* =========================
+   FLOAT ANIMATION
+========================= */
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.weather-card {
+  animation: floating 5s ease-in-out infinite;
+}
+
+.quote-card {
+  animation: floating 6s ease-in-out infinite;
+}
+
+/* =========================
+   GLOW EFFECTS
+========================= */
+
+.weather-card {
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.08);
+}
+
+.pomodoro-card {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.08);
+}
+
+.quote-card {
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.08);
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.light .sidebar {
+  background: rgba(255, 255, 255, 0.7);
+
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light .card {
+  background: rgba(255, 255, 255, 0.7);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light input,
+body.light textarea {
+  color: #111827;
+}
+
+body.light #planner {
+  color: #111827;
+}
+
+body.light .sidebar nav a {
+  color: #334155;
+}
+
+body.light .sidebar nav a:hover {
+  color: #111827;
+}
+
+/* =========================
+   THEME TOAST
+========================= */
+
+.theme-toast{
+
+    position:fixed;
+
+    bottom:30px;
+    right:30px;
+
+    padding:14px 22px;
+
+    border-radius:16px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color:white;
+
+    font-weight:600;
+
+    z-index:9999;
+
+    opacity:0;
+
+    transform:
+    translateY(20px);
+
+    transition:.3s;
+}
+
+.theme-toast.show{
+
+    opacity:1;
+
+    transform:
+    translateY(0);
+}
+
+/* =========================
+   THEME TRANSITION
+========================= */
+
+body,
+.card,
+.sidebar,
+input,
+textarea,
+button{
+    transition:
+    background .4s ease,
+    color .4s ease,
+    border-color .4s ease,
+    transform .3s ease;
+}
+
+/* =========================
+   LIGHT MODE IMPROVEMENTS
+========================= */
+
+body.light{
+
+    background:
+    linear-gradient(
+        135deg,
+        #eef2ff,
+        #f8fafc
+    );
+
+    color:#0f172a;
+}
+
+body.light .topbar p,
+body.light .condition,
+body.light #datetime{
+    color:#475569;
+}
+
+body.light .stat-box p{
+    color:#64748b;
+}
+
+body.light #quote{
+    color:#334155;
+}
+
+body.light .blur1{
+    opacity:.15;
+}
+
+body.light .blur2{
+    opacity:.15;
+}
+
+.nav-link.active{
+    background:
+    linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color:white !important;
+
+    box-shadow:
+    0 10px 25px
+    rgba(139,92,246,.25);
+}
+
+.nav-link.active i{
+    color:white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+  .weather-card,
+  .pomodoro-card,
+  .goals-card,
+  .todo-card,
+  .planner-card,
+  .quote-card,
+  .stats-card {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 80px;
+    padding: 20px 10px;
+  }
+
+  .logo h2 {
+    display: none;
+  }
+
+  .sidebar nav a {
+    justify-content: center;
+  }
+
+  .sidebar nav a span {
+    display: none;
+  }
+
+  .main {
+    margin-left: 80px;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 15px;
+  }
+
+  .dashboard {
+    gap: 15px;
+  }
+
+  #timer {
+    font-size: 3rem;
+  }
+
+  .timer-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .topbar h1 {
+    font-size: 1.5rem;
+  }
+}
